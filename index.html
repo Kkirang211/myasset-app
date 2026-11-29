@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#4f46e5">
+<link rel="manifest" href="manifest.json">
+<link rel="icon" href="icon-192.png">
+<link rel="apple-touch-icon" href="icon-192.png">
+<title>자산관리</title>
+<style>
+  html, body { margin:0; height:100%; background:#f5f6f8; overflow:hidden; }
+  iframe { border:0; width:100%; height:100%; display:block; }
+</style>
+</head>
+<body>
+<!-- 실제 화면은 구글 Apps Script 웹앱(본인 계정 전용)을 그대로 띄웁니다 -->
+<iframe id="app" src="https://script.google.com/macros/s/AKfycbzJhz_-LaqQdmh2UMNLCdMAV69HOXOTBa-rWfPZTJG-t7LcoDh-TvEeBCK81VFV5keE0w/exec" allow="clipboard-write"></iframe>
+<script>
+  if ('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js');
+</script>
+</body>
+</html>
